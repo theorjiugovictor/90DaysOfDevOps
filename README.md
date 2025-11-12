@@ -53,6 +53,14 @@ The project is not a sponsored operation by any vendors and everything is access
     <em>Community Edition: 90 Sessions</em>
   </div>
 
+  <div style="margin: 10px; text-align: center;">
+    <a href="2025.md">
+      <img src="2025.png?raw=true" alt="2025" style="border: 2px solid #555; border-radius: 8px; width: 100%; max-width: 400px;" />
+    </a>
+    <br />
+    <em>Community Edition: 2025</em>
+  </div>
+
 </div>
 
 The quickest way to get in touch is going to be via Twitter, my handle is [@MichaelCade1](https://twitter.com/MichaelCade1)
